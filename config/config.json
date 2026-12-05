@@ -1,0 +1,15 @@
+{
+  "build": "s8sp-dc4f40",
+  "stack": [
+    "ruby",
+    "lua",
+    "typescript"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 495,
+  "mark": "page-s8sp-dc4f40"
+}
