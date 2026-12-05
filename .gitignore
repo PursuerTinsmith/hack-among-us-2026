@@ -1,0 +1,6 @@
+# s8sp-dc4f40
+.bundle/
+luac.out
+*.luac
+*.tsbuildinfo
+# page-s8sp-dc4f40
